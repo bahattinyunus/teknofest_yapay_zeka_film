@@ -275,3 +275,6 @@ Projemizin başarısı, sadece teknik bir çıktı üretmekle değil, sinema end
 <div align="center">
   <i>💡 TEKNOFEST 2025: Geleceğin Yönetmen Koltuğu - Bir Mühendislik Sanatı 💡</i>
 </div>
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
