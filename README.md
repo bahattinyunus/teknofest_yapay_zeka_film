@@ -1,3 +1,7 @@
+<!-- TEKNOFEST-REPOSITORY-NAME:START -->
+> **Canonical repository:** `teknofest-yapay-zeka-film-sinema`
+<!-- TEKNOFEST-REPOSITORY-NAME:END -->
+
 <p align="center">
   <a href="https://www.teknofest.org/">
     <img src="https://img.shields.io/badge/TEKNOFEST_PROJECT-ARAT_DYNAMICS-0B3D91?style=for-the-badge" alt="TEKNOFEST Project by Arat Dynamics" />
@@ -10,8 +14,8 @@
 
 <div align="center">
   
-  [![Lint](https://github.com/bahattinyunus/teknofest_yapay_zeka_film/actions/workflows/lint.yml/badge.svg)](https://github.com/bahattinyunus/teknofest_yapay_zeka_film/actions/workflows/lint.yml)
-  [![Tests](https://github.com/bahattinyunus/teknofest_yapay_zeka_film/actions/workflows/tests.yml/badge.svg)](https://github.com/bahattinyunus/teknofest_yapay_zeka_film/actions/workflows/tests.yml)
+  [![Lint](https://github.com/bahattinyunus/teknofest-yapay-zeka-film-sinema/actions/workflows/lint.yml/badge.svg)](https://github.com/bahattinyunus/teknofest-yapay-zeka-film-sinema/actions/workflows/lint.yml)
+  [![Tests](https://github.com/bahattinyunus/teknofest-yapay-zeka-film-sinema/actions/workflows/tests.yml/badge.svg)](https://github.com/bahattinyunus/teknofest-yapay-zeka-film-sinema/actions/workflows/tests.yml)
   [![Docker](https://img.shields.io/badge/Docker-Ready-blue?logo=docker)](Dockerfile)
   [![Status](https://img.shields.io/badge/DURUM-ELITE_PROD-success?style=for-the-badge&logo=mediamarkttürkiye)](https://github.com/bahattinyunus)
   [![Tech](https://img.shields.io/badge/MİMARİ-INDUSTRIAL_AI-blue?style=for-the-badge&logo=openai)](https://github.com/bahattinyunus)
@@ -157,8 +161,8 @@ docker-compose up --build
 ### Git ve Sanal Ortam
 ```bash
 # Projeyi Klonlayın
-git clone https://github.com/bahattinyunus/teknofest_yapay_zeka_film.git
-cd teknofest_yapay_zeka_film
+git clone https://github.com/bahattinyunus/teknofest-yapay-zeka-film-sinema.git
+cd teknofest-yapay-zeka-film-sinema
 
 # Python sanal ortamı oluşturun ve aktifleştirin
 python -m venv venv
@@ -226,7 +230,7 @@ graph TD
 Proje kaynak koda modülerliği koruyan klasik bir paket yapısında düzenlenmiştir:
 
 ```text
-teknofest_yapay_zeka_film/
+teknofest-yapay-zeka-film-sinema/
 ├── 📂 assets/                    # Bannerlar, logolar ve sabit UI ikonlar
 ├── 📂 docs/                      # Mimari kararlar, matematik modelleri (örn: MATH_MODELS.md)
 ├── 📂 data/                      # Sentetik senaryo datasetleri (fine-tuning için)
